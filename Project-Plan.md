@@ -16,10 +16,10 @@
 ### Quality Assurance
 ### Testing
 Use pytest (https://docs.pytest.org/en/latest/) for unit testing
-All test files should be stored in a file directory that corresponds to the code it tests, and should be prefixed with the word "test_".  For example, the file ./src/server/helloworld.py would be tested by the file ./test/server/test_helloworld.py.
-All tests functions should begin with the prefix "test_" and test a single condition.  The name of the test should be descriptive of what code and use case of that code it tests.
+- All test files should be stored in a file directory that corresponds to the code it tests, and should be prefixed with the word "test_".  For example, the file ./src/server/helloworld.py would be tested by the file ./test/server/test_helloworld.py.
+- All tests functions should begin with the prefix "test_" and test a single condition.  The name of the test should be descriptive of what code and use case of that code it tests.
 Upon discovery of a bug, a test should be written to recreate it.  That test should remain after the bug is fixed, unless it no longer applies.
-Tests should be executed independently of other tests.  State-dependent testing can be achieved with setup and teardown functions prior to and after the test is executed.
+- Tests should be executed independently of other tests.  State-dependent testing can be achieved with setup and teardown functions prior to and after the test is executed.
 Jenkins jobs will run nightly and potentially whenever changes are merged into master.  These jobs include unit tests, code coverage metrics, and style metrics.  Reports will be logged and tracked over the lifecycle of the project, and reported to appropriate Slack channels upon execution.
 
 ### Configuration Management
